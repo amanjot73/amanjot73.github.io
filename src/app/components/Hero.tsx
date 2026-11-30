@@ -90,7 +90,7 @@ export function Hero() {
               <Button
   size="lg"
   className="bg-teal-600 text-white hover:bg-teal-700 hover:text-white shadow-lg shadow-teal-600/30 hover:shadow-teal-600/50 transition-all duration-300 hover:scale-105"
-  onClick={() => window.open('https://drive.google.com/file/d/1BfGzIfL6ShpV5id1UKf7wzLDHPfoVF7S/view?usp=drive_link', '_blank')}
+  onClick={() => window.open('https://drive.google.com/file/d/1X7kCdAtIz0GgOwKSrCDvrZGvdUBgj5Xp/view?usp=sharing', '_blank')}
 >
   <Download className="mr-2 h-4 w-4 text-inherit" />
   Download Resume
