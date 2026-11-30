@@ -93,7 +93,7 @@ export function Hero() {
   onClick={() => window.open('https://drive.google.com/file/d/1X7kCdAtIz0GgOwKSrCDvrZGvdUBgj5Xp/view?usp=sharing', '_blank')}
 >
   <Download className="mr-2 h-4 w-4 text-inherit" />
-  Download Resume
+  View/Download Resume
 </Button>
             </div>
           </div>
