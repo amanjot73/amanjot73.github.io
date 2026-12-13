@@ -40,6 +40,13 @@ const projects = [
     github: 'https://github.com/amanjot73/World-Happiness-Analysis-Dashboard'
   },
   {
+    title: 'Intelligent Document Retrieval',
+    description: 'Built a Retrieval-Augmented Generation (RAG) application that lets users upload PDF, DOCX, and TXT documents and ask questions in plain English. Implemented hybrid search combining vector and keyword retrieval with cross-encoder reranking, generating cited answers using Google Gemini.',
+    techStack: ['Python', 'Streamlit', 'ChromaDB'],
+    link: '#',
+    github: 'https://github.com/amanjot73/Intelligent-Document-Retrieval'
+  },
+  {
     title: 'More Projects Coming Soon',
     description: 'I\'m constantly working on new and exciting projects. Check back soon to see more of my work!',
     techStack: [],
