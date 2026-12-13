@@ -5,6 +5,13 @@ import { Badge } from './ui/badge';
 
 const projects = [
   {
+    title: 'Intelligent Document Retrieval',
+    description: 'Built a Retrieval-Augmented Generation (RAG) application that lets users upload PDF, DOCX, and TXT documents and ask questions in plain English. Implemented hybrid search combining vector and keyword retrieval with cross-encoder reranking, generating cited answers using Google Gemini.',
+    techStack: ['Python', 'Streamlit', 'ChromaDB'],
+    link: '#',
+    github: 'https://github.com/amanjot73/Intelligent-Document-Retrieval'
+  },
+  {
     title: 'Hospital Management System',
     description: 'A multi-module Django-based hospital management system designed to streamline hospital operations with role-based access for admins, doctors, patients, receptionists, and pharmacists. Supports appointment scheduling, prescription handling, and centralized patient record management.',
     techStack: ['Python', 'Django'],
@@ -38,13 +45,6 @@ const projects = [
     techStack: ['Power BI', 'DAX', 'Data Modeling'],
     link: '#',
     github: 'https://github.com/amanjot73/World-Happiness-Analysis-Dashboard'
-  },
-  {
-    title: 'Intelligent Document Retrieval',
-    description: 'Built a Retrieval-Augmented Generation (RAG) application that lets users upload PDF, DOCX, and TXT documents and ask questions in plain English. Implemented hybrid search combining vector and keyword retrieval with cross-encoder reranking, generating cited answers using Google Gemini.',
-    techStack: ['Python', 'Streamlit', 'ChromaDB'],
-    link: '#',
-    github: 'https://github.com/amanjot73/Intelligent-Document-Retrieval'
   },
   {
     title: 'More Projects Coming Soon',
